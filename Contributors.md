@@ -1,2 +1,4 @@
-
-***
+| Name              | Type of Contribution | Short Description                             | Date     |
+|-------------------|----------------------|-----------------------------------------------|----------|
+| Jackson Chadfield | Feature              | PR/Issue Templates                            | 22-03-01 |
+| Fraser McCallum   | Feature              | Initial Project Structure + Open Source Files | 22-03-02 |
