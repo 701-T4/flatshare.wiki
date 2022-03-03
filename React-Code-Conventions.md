@@ -56,6 +56,10 @@ The most important directories for the project are as follows:
 /src/pages - contains the main pages of the application (for routing)
 /src/components/{page} - contains all the components used by {page}
 /src/components/common - components used by multiple pages and components
+/src/hooks - custom react hooks
+/src/services - code for third party things
+/src/styles - home for root css code
+/src/util - any other random code
 
 /public - files to be copied directly to the root of the website
 ```
