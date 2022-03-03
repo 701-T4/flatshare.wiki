@@ -41,3 +41,7 @@ A cloud service provider. Where our website and services (i.e. auth) is hosted.
 ## Tailwind
 
 A CSS framework that generates large numbers of CSS classes that make it easy to apply CSS styling. Recommend installing the tailwind VS Code extension.
+
+## Github Workflows
+
+Inside the .github folder contains various files related to the github hosted repository. The workflows folder provide a list of instructions that can run on various events, such as making a PR or merging a PR. These will be used to build the PR changes and ensure they compile and work fine, as well as ensure code styling.
