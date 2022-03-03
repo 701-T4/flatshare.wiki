@@ -2,3 +2,4 @@
 |-------------------|----------------------|-----------------------------------------------|----------|
 | Jackson Chadfield | Feature              | PR/Issue Templates                            | 22-03-01 |
 | Fraser McCallum   | Feature              | Initial Project Structure + Open Source Files | 22-03-02 |
+| Jackson Chadfield | Feature              | Initial backend development, ping endpoint    | 22-03-02 |\
