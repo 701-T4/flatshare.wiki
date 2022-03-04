@@ -14,6 +14,8 @@ While running `yarn run start:dev` locally on windows PowerShell, use `ctrl + c`
 
 **Solution:**
 
+The preferred solution is simply to use Git Bash. If that fails, try the next solution below.
+
 Kill it by running `taskkill /F /IM node.exe`. 
 
 More detail please visit: https://stackoverflow.com/questions/4075287/node-express-eaddrinuse-address-already-in-use-kill-server
