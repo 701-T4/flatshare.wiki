@@ -1,10 +1,5 @@
 # Navigation
 * [Home][home]
-* **Administration**
-  * [Team Agreement][teamAgreement]
-  * **Meeting Minutes - Front End**
-    * [Front-End 06-03-22][FE060322]
-  * **Meeting Minutes - Back End**
 * **Repo Documents**
   * [Introduction and Tools][introTools]
   * [Project Proposal][projProp]
@@ -17,8 +12,21 @@
     * [React Code Conventions][reactConvent]
     * [React Tips][reactTips]
   * [Troubleshooting][troubleshotting]
+* **Internal Documentation**
+  * [Team Agreement][teamAgreement]
+  * **Meeting Minutes - Front End**
+    * [Front-End 06-03-22][FE060322]
+  * **Meeting Minutes - Back End**
+  * **Meeting Minutes - Whole Team**
+    * [Whole-Team 01-03-22][WT010322]
+    * [Whole-Team 02-03-22][WT020322]
+  * **Recordings**
+    * [Whole-Team 01-03-22][rec010322]
+    * [Whole-Team 02-03-22][rec020322]
 
 [home]: https://github.com/701-T4/platform/wiki
+[WT010322]: https://github.com/701-T4/platform/wiki/Meeting---Whole-Team-01-03-22
+[WT020322]: https://github.com/701-T4/platform/wiki/Meeting---Whole-Team-02-03-22
 [teamAgreement]: https://github.com/701-T4/platform/wiki/Team-Agreement
 [FE060322]: https://github.com/701-T4/platform/wiki/meeting-06-03
 [howToIssues]: https://github.com/701-T4/platform/wiki/Github-Checklist---How-to-'Issues'
@@ -30,3 +38,5 @@
 [reactConvent]: https://github.com/701-T4/platform/wiki/React-Code-Conventions
 [reactTips]: https://github.com/701-T4/platform/wiki/React-Tips
 [troubleshotting]: https://github.com/701-T4/platform/wiki/Trouble-Shooting
+[rec010322]: https://drive.google.com/file/d/1-bqXYF7sxu5Et0tMU7sZvneoP0pwiXgB/view?usp=sharing
+[rec020322]: https://drive.google.com/file/d/1XuzQgwjx54e-arCweKFts8FuduS6qqgj/view?usp=sharing
