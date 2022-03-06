@@ -77,7 +77,7 @@ Once the view and controller are done, replacing the view that is being rendered
 In summary, the view of the component should be quite "dumb". It doesn't really know anything other than what it was told in its props. The controller can have a much greater understanding of what is going on in the application, but itself should not do much in the way of changing the DOM.
 
 ### Controller/View Split Example
-This is a simple example of this pattern. The component is a simple text input that displays a sharing code, and a button that will copy that text to your clipboard.
+This is a simple example of this pattern. The component is a simple text input that displays a sharing code (fetched from the API), and a button that will copy that text to your clipboard.
 
 ```tsx
 // ShareLinkController.tsx
