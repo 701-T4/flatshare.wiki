@@ -81,7 +81,6 @@ This is a simple example of this pattern. The component is a simple text input t
 
 ```tsx
 // ShareLinkController.tsx
-
 import React from 'react';
 import { useApi } from '../../hooks/useApi';
 import ShareLinkView from './ShareLinkView';
@@ -89,10 +88,13 @@ import ShareLinkView from './ShareLinkView';
 interface ShareLinkControllerProps {}
 
 const ShareLinkController: React.FC<ShareLinkControllerProps> = () => {
-  // Controller gets the sharing link from the API
+  // Controller gets information from Context
+  const { flatId } = useFlatContext();
+
+  // Controller gets information from API
   const { data: sharingLink } = useApi('/api/flat/link', {
     method: 'GET',
-    queryParams: { flatId: '1' },
+    queryParams: { flatId },
   });
 
   // Controller defines the logic for how the copying to clipboard is done
@@ -105,7 +107,6 @@ const ShareLinkController: React.FC<ShareLinkControllerProps> = () => {
 };
 
 export default ShareLinkController;
-
 ```
 
 ```tsx
@@ -140,6 +141,5 @@ const ShareLinkView: React.FC<ShareLinkViewProps> = ({
 };
 
 export default ShareLinkView;
-
 ```
 
