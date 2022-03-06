@@ -83,6 +83,7 @@ This is a simple example of this pattern. The component is a simple text input t
 // ShareLinkController.tsx
 import React from 'react';
 import { useApi } from '../../hooks/useApi';
+import { useFlatContext } from '../../hooks/useFlatContext';
 import ShareLinkView from './ShareLinkView';
 
 interface ShareLinkControllerProps {}
