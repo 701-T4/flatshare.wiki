@@ -6,7 +6,7 @@
   * [Development Environment Specification][devEnvSpec]
   * [Contributions][contributions]
 * **Tips and Tricks**
-  * [How to 'Issues'][howToIssues]
+  * [How to 'Issues' (GitHub Checklist)][howToIssues]
   * **React**
     * [Quick React JS Intro][reactIntro]
     * [React Code Conventions][reactConvent]
