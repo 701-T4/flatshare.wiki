@@ -75,3 +75,71 @@ When designing the controller for a component, typically the only returned JSX w
 Once the view and controller are done, replacing the view that is being rendered by the controller to the real one, and passing down real props, should be all that is required to get a complete unit.
 
 In summary, the view of the component should be quite "dumb". It doesn't really know anything other than what it was told in its props. The controller can have a much greater understanding of what is going on in the application, but itself should not do much in the way of changing the DOM.
+
+### Controller/View Split Example
+This is a simple example of this pattern. The component is a simple text input that displays a sharing code, and a button that will copy that text to your clipboard.
+
+```tsx
+// ShareLinkController.tsx
+
+import React from 'react';
+import { useApi } from '../../hooks/useApi';
+import ShareLinkView from './ShareLinkView';
+
+interface ShareLinkControllerProps {}
+
+const ShareLinkController: React.FC<ShareLinkControllerProps> = () => {
+  // Controller gets the sharing link from the API
+  const { data: sharingLink } = useApi('/api/flat/link', {
+    method: 'GET',
+    queryParams: { flatId: '1' },
+  });
+
+  // Controller defines the logic for how the copying to clipboard is done
+  const onCopy = async () => {
+    await navigator.clipboard.writeText(sharingLink);
+  };
+
+  // Controller passes this data to the view
+  return <ShareLinkView onCopy={onCopy} sharingLink={sharingLink} />;
+};
+
+export default ShareLinkController;
+
+```
+
+```tsx
+// ShareLinkView.tsx
+
+import React from 'react';
+import { ClipboardCopyIcon } from '@heroicons/react/outline';
+
+interface ShareLinkViewProps {
+  // The view declares the data it needs
+  sharingLink: string;
+  onCopy: () => void;
+}
+
+const ShareLinkView: React.FC<ShareLinkViewProps> = ({
+  sharingLink,
+  onCopy,
+}) => {
+  return (
+    <div className="flex gap-x-2 items-center">
+      <input className="rounded p-2" readOnly>
+        {/* The view displays this data however it wants to */}
+        {sharingLink}
+      </input>
+      <ClipboardCopyIcon
+        className="text-white p-1 rounded w-8"
+        // The view alerts the controller of actions taken, which are then handled in the controller.
+        onClick={onCopy}
+      />
+    </div>
+  );
+};
+
+export default ShareLinkView;
+
+```
+
