@@ -144,3 +144,16 @@ const ShareLinkView: React.FC<ShareLinkViewProps> = ({
 export default ShareLinkView;
 ```
 
+### The Somewhat Better Way To Do This
+
+Rather than having the View component hard coded in the controller, the controller instead declares a render function as a prop. This means the creator of the Controller can then pass in the desired view. The controller then simply calls that function with the props.
+
+```tsx
+// Wherever the controller is used
+return <ShareLinkController render={ShareLinkView} />
+```
+
+```tsx
+// Inside the controller
+return render({sharingLink, onCopy})
+```
