@@ -15,7 +15,7 @@ A component declaration should look like this:
 ```tsx
 import React from "react"
 
-interface MyComponentProps {
+export interface MyComponentProps {
   name: string;
 }
 
@@ -34,7 +34,7 @@ If you use VS Code, the following can be added to your User Snippets file (Botto
     "body": [
       "import React from \"react\"",
       "",
-      "interface ${1:$TM_FILENAME_BASE}Props {}",
+      "export interface ${1:$TM_FILENAME_BASE}Props {}",
       "",
       "const ${1:$TM_FILENAME_BASE}: React.FC<${1:$TM_FILENAME_BASE}Props> = () => {",
       "  $0",
