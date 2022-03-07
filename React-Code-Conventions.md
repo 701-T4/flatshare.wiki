@@ -160,7 +160,8 @@ interface ShareLinkControllerProps {
   render(props: ShareLinkViewProps): void
 }
 
-// ... 
-
+const ShareLinkController: React.FC<ShareLinkControllerProps> = ({ render }) => {
+  // ...
   return render({sharingLink, onCopy})
+}
 ```
