@@ -150,7 +150,9 @@ Rather than having the View component hard coded in the controller, the controll
 
 ```tsx
 // Wherever the controller is used
-return <ShareLinkController render={ShareLinkView} />
+return <ShareLinkController render={ShareLinkView} /> // Using ShareLinkView
+
+return <ShareLinkController render={AnotherShareLinkView} /> // Shares the logic, but a different view
 ```
 
 ```tsx
