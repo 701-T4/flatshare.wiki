@@ -3,8 +3,13 @@
 * **Repo Documents**
   * [Introduction and Tools][introTools]
   * [Project Proposal][projProp]
-  * [Development Environment Specification][devEnvSpec]
   * [Contributions][contributions]
+  * **Specifications**
+    * [Development Environment Specification][devEnvSpec]
+    * [Account Management Specification][accSpec]
+    * [Bill Splitting Specification][billSpec]
+    * [Task Splitting Specification][taskSpec]
+    * [Passwords Specification][passSpec]
 * **Tips and Tricks**
   * [How to 'Issues' (GitHub Checklist)][howToIssues]
   * **React**
@@ -40,3 +45,7 @@
 [troubleshotting]: https://github.com/701-T4/platform/wiki/Trouble-Shooting
 [rec010322]: https://drive.google.com/file/d/1-bqXYF7sxu5Et0tMU7sZvneoP0pwiXgB/view?usp=sharing
 [rec020322]: https://drive.google.com/file/d/1XuzQgwjx54e-arCweKFts8FuduS6qqgj/view?usp=sharing
+[accSpec]: https://github.com/701-T4/platform/wiki/Account-Management-Specification
+[billSpec]: https://github.com/701-T4/platform/wiki/Bill-Splitting-Specification
+[taskSpec]: https://github.com/701-T4/platform/wiki/Task-Splitting-Specification
+[passSpec]: https://github.com/701-T4/platform/wiki/Passwords-Specification
