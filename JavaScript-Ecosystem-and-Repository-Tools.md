@@ -49,3 +49,8 @@ Inside the .github folder contains various files related to the github hosted re
 ## Openapi-typescript
 
 Convert OpenAPI 3.0 and 2.0 (Swagger) schemas to TypeScript interfaces using Node.js.
+
+
+## Docker
+
+Docker is used to setting up the dev environment and running the test. Containerize the application could help us to ensure that each of us has all the dependencies we need and running/deploy on multiple different machines
