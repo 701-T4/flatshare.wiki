@@ -116,7 +116,7 @@ export default ShareLinkController;
 import React from 'react';
 import { ClipboardCopyIcon } from '@heroicons/react/outline';
 
-interface ShareLinkViewProps {
+export interface ShareLinkViewProps {
   // The view declares the data it needs
   sharingLink: string;
   onCopy: () => void;
@@ -155,5 +155,12 @@ return <ShareLinkController render={ShareLinkView} />
 
 ```tsx
 // Inside the controller
-return render({sharingLink, onCopy})
+
+interface ShareLinkControllerProps {
+  render(props: ShareLinkViewProps): void
+}
+
+// ... 
+
+  return render({sharingLink, onCopy})
 ```
