@@ -45,4 +45,17 @@ Here is a checklist of solving this problem
 
 More details please visit: [Backend ReadMe](https://github.com/701-T4/platform/tree/main/packages/backend#readme)
 
+### Backend Fail to start in docker
+
+**Problem:**
+
+An error was raised when starting the backend in docker saying `Ports are not available`
+
+![image](https://user-images.githubusercontent.com/65271856/157167122-4dc52d86-c1fa-4893-83b8-710f2bb0574a.png)
+
+**Solution:**
+
+This could be caused by not terminating node.js process properly in previous local development. Please try the solution at [Node.js Process Fail to Kill](#nodejs-process-fail-to-kill)
+
+
 ## Other Trouble Shooting
