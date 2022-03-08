@@ -5,6 +5,8 @@ The Trouble Shooting Page records common problems encountered during development
 
 ## Backend Trouble Shooting
 
+---
+
 ### Node.js Process Fail to Kill
 **Problem:**
 
@@ -19,5 +21,28 @@ The preferred solution is simply to use Git Bash. If that fails, try the next so
 Kill it by running `taskkill /F /IM node.exe`. 
 
 More detail please visit: https://stackoverflow.com/questions/4075287/node-express-eaddrinuse-address-already-in-use-kill-server
+
+---
+
+### Database fail to connect
+**Problem:**
+
+An error message `Unable to connect to the database` shows up in the MongooseModule 
+
+![image](https://user-images.githubusercontent.com/65271856/157164714-330d9418-64e8-48f5-901b-a9359c69299c.png)
+
+**Solution:**
+
+Here is a checklist of solving this problem
+
+* Install MongoDB : [Install on Windows](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/), [Install on MacOS](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/), [Install on Linux](https://docs.mongodb.com/manual/administration/install-on-linux/)
+
+* Configure `.env` file
+  1. Change your directory to the backend folder. (Suppose the root of the project is your platform folder) For instance, I am currently in `D:\GitHub\701-T4\platform`. I will need to run `cd packages/backend`
+  2. Set up the development and production environment by running these two commands
+    * `cp ./.env.development.template ./.env.development`
+    * `cp ./.env.production.template ./.env.production`
+
+More details please visit: [Backend ReadMe](https://github.com/701-T4/platform/tree/main/packages/backend#readme)
 
 ## Other Trouble Shooting
