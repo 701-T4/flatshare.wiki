@@ -45,6 +45,8 @@ Here is a checklist of solving this problem
 
 More details please visit: [Backend ReadMe](https://github.com/701-T4/platform/tree/main/packages/backend#readme)
 
+---
+
 ### Backend Fail to start in docker
 
 **Problem:**
@@ -57,5 +59,6 @@ An error was raised when starting the backend in docker saying `Ports are not av
 
 This could be caused by not terminating node.js process properly in previous local development. Please try the solution at [Node.js Process Fail to Kill](#nodejs-process-fail-to-kill)
 
+---
 
 ## Other Trouble Shooting
