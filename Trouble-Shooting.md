@@ -47,7 +47,7 @@ More details please visit: [Backend ReadMe](https://github.com/701-T4/platform/t
 
 ---
 
-### Backend Fail to start in docker
+### Backend fail to start in docker
 
 **Problem:**
 
