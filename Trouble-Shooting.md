@@ -37,7 +37,7 @@ Here is a checklist of solving this problem
 
 * Install MongoDB : [Install on Windows](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/), [Install on MacOS](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/), [Install on Linux](https://docs.mongodb.com/manual/administration/install-on-linux/)
 
-* Configure `.env` file
+* Configure `.env.development` and `env.production` file
   1. Change your directory to the backend folder. (Suppose the root of the project is your platform folder) For instance, I am currently in `D:\GitHub\701-T4\platform`. I will need to run `cd packages/backend`
   2. Set up the development and production environment by running these two commands
     * `cp ./.env.development.template ./.env.development`
