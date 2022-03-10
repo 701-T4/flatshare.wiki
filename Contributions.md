@@ -6,4 +6,5 @@
 | Oscar Li          | Documentation        | PR/Issue Template Checklists                  | 22-03-04 |
 | Maggie Pedersen   | Feature              | Dockerise application and tests               | 22-03-07 |
 | John Jia          | Feature              | Dockerise application and tests               | 22-03-07 |
-| Yujia Wu         | Design              | Landing Page and ManageAccountPage              | 22-03-07 |\
+| Yujia Wu          | Design               | Landing Page and ManageAccountPage            | 22-03-07 |
+| Aryan S Ronee     | Design               | ManageAccountPage and CreateHousePage         | 22-03-07 |
