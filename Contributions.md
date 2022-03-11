@@ -8,4 +8,4 @@
 | John Jia          | Feature              | Dockerise application and tests               | 22-03-07 |
 | Yujia Wu          | Design               | Landing Page and ManageAccountPage            | 22-03-07 |
 | Aryan S Ronee     | Design               | ManageAccountPage and CreateHousePage         | 22-03-07 |
-| Kelvin Shen       | Feature              | Firebase Authentication                       | 22-03-07 |
+| Kelvin Shen       | Feature              | Firebase Authentication Google SignIn         | 22-03-07 |
