@@ -11,3 +11,5 @@
 | Kelvin Shen       | Feature              | Firebase Authentication Google SignIn         | 22-03-07 |
 | Abhijote Rehal    | Feature              | User login guard                              | 22-03-10 |
 | Brooke Knowles    | Feature              | User login guard                              | 22-03-10 |
+| John Jia          | Feature              | Account Management and sharing link code      | 22-03-11 |
+| Maggie Pedersen   | Feature              | Account Management and sharing link code      | 22-03-11 |
