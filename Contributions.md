@@ -9,3 +9,5 @@
 | Yujia Wu          | Design               | Landing Page and ManageAccountPage            | 22-03-07 |
 | Aryan S Ronee     | Design               | ManageAccountPage and CreateHousePage         | 22-03-07 |
 | Kelvin Shen       | Feature              | Firebase Authentication Google SignIn         | 22-03-07 |
+| Abhijote Rehal    | Feature              | User login guard                              | 22-03-10 |
+| Brooke Knowles    | Feature              | User login guard                              | 22-03-10 |
