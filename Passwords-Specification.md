@@ -1,8 +1,10 @@
 Implementation due 18 March 2022
 
 # Authors
-Jackson Chadfield
+Jackson Chadfield  
 Fraser McCallum
+
+Editor/Translator: Kayla Aylward  
 
 ## Specification
 * Users can add notes (essentially key-value pairs)
