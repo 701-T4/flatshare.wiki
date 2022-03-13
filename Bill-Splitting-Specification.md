@@ -34,17 +34,22 @@ Editor/Translator: Kayla Aylward
   * Proof should be able to be accessed from blob storage.
     * https://firebase.google.com/products/storage.
   * Add endpoints:
-    * GET /bills.
+    * GET /bills
       * Retrieve all bills in the users flat.
       * Bills Ordered first ordered by not paid first then paid.
         * Then ordered by the due date (most urgent at top).
       * Response structure should be the same as db structure.
-    * POST /house/bills.
+    * POST /house/bills
       * Create a new bill.
-    * PUT /house/bills/{id}.
+    * PUT /house/bills/{id}
       * Update a bill.
-    * DELETE /house/bills/{id}.
+      * Ensure requestor is the owner.
+      * Can only update name and description.
+    * PUT /house/bills/{id}/payment
+      * Mark a user as having paid or unpaid a bill.
+    * DELETE /house/bills/{id}
       * Delete a bill.
+      * Ensure requestor is the owner.
     * GET /house/users
       * Return all users in the house
 
@@ -65,6 +70,7 @@ Editor/Translator: Kayla Aylward
     * The details page should also name the bill, show description, cost etc.
     * There should be a button (i.e. a toggle) to indicate it is paid.
       * You do not need to upload a bill in order to select this toggle.
+    * The OWNER of the task should be able to edit parameters, such as the description, name.
   * Go back to the dashboard button.
   * At the top of the page there should be an option to create a new bill
     * This can be modal:
