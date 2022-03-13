@@ -80,3 +80,4 @@ Editor/Translator: Kayla Aylward
       * Total cost.
       * Option for splitting bill evenly (default on)
       * If unchecked, show a table of all the people in the house, the user can enter specific quantities for each user to pay.
+* Also ensure a go back to dashboard option at the top that navigates back to the dashboard.
