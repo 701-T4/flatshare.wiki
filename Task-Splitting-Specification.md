@@ -17,45 +17,45 @@ Editor/Translator: Kayla Aylward
 
 ## Back-End
 * Introduce new “tasks” table with the following structure:
-  * name
-  * description
-  * last_completed (optional, time)
-  * due_date
-  * interval (optional, in seconds)
-  * assigned (user id)
+  * name,
+  * description,
+  * last_completed (optional, time),
+  * due_date,
+  * interval (optional, in seconds),
+  * assigned (user id),
   * pool (optional, user id array)
-* User Pool - random user from pool will be assigned to task
-* Recurrence Rules
-  * Recurrence should be checked whenever a task is queried before it is returned
-  * If the current time is past due_date + interval
-    * Set to incomplete (delete last_completed column)
-    * Set due date to (due_date + interval)
-      * If this is in the past increase by interval until the future
-    * Reassign from user pool, if needed
+* User Pool - random user from pool will be assigned to task.
+* Recurrence Rules:
+  * Recurrence should be checked whenever a task is queried before it is returned.
+  * If the current time is past due_date + interval:
+    * Set to incomplete (delete last_completed column).
+    * Set due date to (due_date + interval).
+      * If this is in the past increase by interval until the future.
+    * Reassign from user pool, if needed.
 * Endpoints
   * GET /house/tasks
-    * Return all active tasks in the house
+    * Return all active tasks in the house.
   * GET /user/tasks
-    * Return all active tasks assigned to user
+    * Return all active tasks assigned to user.
   * POST /house/tasks
-    * Create a new task
+    * Create a new task.
   * PUT /house/task/{id}
-    * Ensure requestor is the owner
-    * Modify task name, description or pool
-    * If assigned user is no longer in pool choose a new assigned user
+    * Ensure requestor is the owner.
+    * Modify task name, description or pool.
+    * If assigned user is no longer in pool choose a new assigned user.
   * PUT /house/task/{id}/completed
-    * Mark a user as having completed (or not) a task
-    * User must be assigned
+    * Mark a user as having completed (or not) a task.
+    * User must be assigned.
   * DELETE /house/task/{id}
-    * Delete a task
-    * User must be owner
+    * Delete a task.
+    * User must be owner.
 
 ## Front-End
 * Add a new PRIVATE page - /tasks
 * Tasks card on dashboard should navigate to this.
-* This page should list all the tasks in the flat
-  * Recommend using cards similar to those on dashboard page
-  * Card should list task name, description, completed checkbox
+* This page should list all the tasks in the flat:
+  * Recommend using cards similar to those on dashboard page.
+  * Card should list task name, description, completed checkbox.
   * Task ordering:
     * Incomplete assigned to user
     * Other incomplete tasks
