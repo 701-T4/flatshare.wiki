@@ -31,7 +31,7 @@ Editor/Translator: Kayla Aylward
     * amount,
     * paid (boolean),
     * proof (blob storage id)
-  * Proof (optional link or id blob storage).
+  * Proof should be able to be accessed from blob storage.
     * https://firebase.google.com/products/storage.
   * Add endpoints:
     * GET /bills.
@@ -39,12 +39,14 @@ Editor/Translator: Kayla Aylward
       * Bills Ordered first ordered by not paid first then paid.
         * Then ordered by the due date (most urgent at top).
       * Response structure should be the same as db structure.
-    * POST /bills.
+    * POST /house/bills.
       * Create a new bill.
-    * PUT /bills/{id}.
+    * PUT /house/bills/{id}.
       * Update a bill.
-    * DELETE /bills/{id}.
+    * DELETE /house/bills/{id}.
       * Delete a bill.
+    * GET /house/users
+      * Return all users in the house
 
 ## Front-End Specifications
 * Add a new PRIVATE page - /bills.
