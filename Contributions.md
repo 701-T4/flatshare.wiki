@@ -7,7 +7,7 @@
 | Kayla Aylward     | Documentation        | Wiki Update/Organisation                      | 22-03-06 |
 | Maggie Pedersen   | Feature              | Dockerise application and tests               | 22-03-07 |
 | John Jia          | Feature              | Dockerise application and tests               | 22-03-07 |
-| Yujia Wu          | Design               | Landing Page and ManageAccountPage            | 22-03-07 |
+| Yujia Wu          | Design/Feature               | Landing Page and ManageAccountPage and Implement the ManageAccount page design.            | 22-03-07 |
 | Aryan S Ronee     | Design               | ManageAccountPage and CreateHousePage         | 22-03-07 |
 | Kelvin Shen       | Feature              | Firebase Authentication Google SignIn         | 22-03-07 |
 | Abhijote Rehal    | Feature              | User login guard                              | 22-03-10 |
