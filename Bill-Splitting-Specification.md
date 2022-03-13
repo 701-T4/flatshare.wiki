@@ -31,9 +31,9 @@ Editor/Translator: Kayla Aylward
     * amount,
     * paid (boolean),
     * proof (blob storage id)
-  * Proof should be able to be accessed from blob storage.
+* Proof should be able to be accessed from blob storage.
     * https://firebase.google.com/products/storage.
-  * Add endpoints:
+* Add endpoints:
     * GET /bills
       * Retrieve all bills in the users flat.
       * Bills Ordered first ordered by not paid first then paid.
