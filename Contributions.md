@@ -4,6 +4,7 @@
 | Fraser McCallum   | Feature              | Initial Project Structure + Open Source Files | 22-03-02 |
 | Jackson Chadfield | Feature              | Initial backend development, ping endpoint    | 22-03-02 |
 | Oscar Li          | Documentation        | PR/Issue Template Checklists                  | 22-03-04 |
+| Kayla Aylward     | Documentation        | Wiki Update/Organisation                      | 22-03-06
 | Maggie Pedersen   | Feature              | Dockerise application and tests               | 22-03-07 |
 | John Jia          | Feature              | Dockerise application and tests               | 22-03-07 |
 | Yujia Wu          | Design               | Landing Page and ManageAccountPage            | 22-03-07 |
