@@ -53,4 +53,4 @@
 [billSpec]: https://github.com/701-T4/platform/wiki/Bill-Splitting-Specification
 [taskSpec]: https://github.com/701-T4/platform/wiki/Task-Splitting-Specification
 [passSpec]: https://github.com/701-T4/platform/wiki/Passwords-Specification
-[setupCD}: https://github.com/701-T4/flatshare/wiki/Deployment-Setup
+[setupCD]: https://github.com/701-T4/flatshare/wiki/Deployment-Setup
