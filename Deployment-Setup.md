@@ -31,5 +31,7 @@ During the setup of the services we will add secrets here so keep this page open
 ## Backend Deployment
 ### Database
 1. Create a new shared (free) cluster. It can be in any region with any provider
-2. Add a user with a strong **password** with the access roles `readWrite@prod` or similar
+2. Add a user with a strong **password** with the access roles `readWrite@prod` or similar. Note down the password
 3. In <kbd>Network Access</kbd>, click <kbd>Add IP Address</kbd> and <kbd>Allow Access From Anywhere</kbd>
+4. You can now click on <kbd>Database</kbd> -> <kbd>Connect</kbd> -> <kbd>Connect your Application</kbd> -> <kbd>Password</kbd> to get a connection string
+5. Replace the username and password in the connection string and add it to an environment secret called `DATABASE_URI`
