@@ -27,6 +27,7 @@ During the setup of the services we will add secrets here so keep this page open
 5. Go to the [application account settings](https://dashboard.heroku.com/account/applications)
 6. Click <kbd>Create Authorisation</kbd>. A good description would be "github deployment".
 7. Copy the `Authorization Token` into an environment secret called `HEROKU_API_KEY`
+8. Replace the email for the heroku deploy step in `.github/workflows/deploy.yml` with your own
 
 ## Backend Deployment
 ### Database
@@ -40,4 +41,4 @@ During the setup of the services we will add secrets here so keep this page open
 1. In your firestore project (in the console) click on the settings icon next to <kbd>Project Overview</kbd> and then click <kbd>Project settings</kbd> -> <kbd>Service accounts</kbd>.
 2. Click <kbd>Generate new private key</kbd> and save the JSON file
 3. Copy the JSON text into an environment secret named `FIREBASE_SERVICE_ACCOUNT`
-4. You will probably also need to modify `/packages/frontend/.firebaserc` to your project id
+4. You will probably also need to modify `/packages/frontend/.firebaserc` and the deploy step in `.github/workflows/deploy.yml` to your project id
