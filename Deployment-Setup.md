@@ -35,3 +35,9 @@ During the setup of the services we will add secrets here so keep this page open
 3. In <kbd>Network Access</kbd>, click <kbd>Add IP Address</kbd> and <kbd>Allow Access From Anywhere</kbd>
 4. You can now click on <kbd>Database</kbd> -> <kbd>Connect</kbd> -> <kbd>Connect your Application</kbd> -> <kbd>Password</kbd> to get a connection string
 5. Replace the username and password in the connection string and add it to an environment secret called `DATABASE_URI`
+
+### Firestore
+1. In your firestore project (in the console) click on the settings icon next to <kbd>Project Overview</kbd> and then click <kbd>Project settings</kbd> -> <kbd>Service accounts</kbd>.
+2. Click <kbd>Generate new private key</kbd> and save the JSON file
+3. Copy the JSON text into an environment secret named `FIREBASE_SERVICE_ACCOUNT`
+4. You will probably also need to modify `/packages/frontend/.firebaserc` to your project id
