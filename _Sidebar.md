@@ -56,3 +56,4 @@
 [taskSpec]: https://github.com/701-T4/platform/wiki/Task-Splitting-Specification
 [passSpec]: https://github.com/701-T4/platform/wiki/Passwords-Specification
 [setupCD]: https://github.com/701-T4/flatshare/wiki/Deployment-Setup
+[Extract-JWT(JSON-Web-Token)-for-endpoint-debugging] : https://github.com/701-T4/flatshare/wiki/Extract-JWT(JSON-Web-Token)-for-endpoint-debugging
