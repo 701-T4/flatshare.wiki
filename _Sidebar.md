@@ -16,6 +16,8 @@
     * [Quick React JS Intro][reactIntro]
     * [React Code Conventions][reactConvent]
     * [React Tips][reactTips]
+  * **Backend**
+    * [Extract JWT(JSON Web Token) for endpoint debugging][Extract-JWT(JSON-Web-Token)-for-endpoint-debugging]
   * [Troubleshooting][troubleshotting]
 * **Internal Documentation**
   * [Team Agreement][teamAgreement]
