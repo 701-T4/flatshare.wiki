@@ -34,7 +34,7 @@ Editor/Translator: Kayla Aylward
 * Proof should be able to be accessed from blob storage.
     * https://firebase.google.com/products/storage.
 * Add endpoints:
-    * GET /bills
+    * GET /house/bills
       * Retrieve all bills in the users flat.
       * Bills Ordered first ordered by not paid first then paid.
         * Then ordered by the due date (most urgent at top).
@@ -50,8 +50,6 @@ Editor/Translator: Kayla Aylward
     * DELETE /house/bills/{id}
       * Delete a bill.
       * Ensure requestor is the owner.
-    * GET /house/users
-      * Return all users in the house
 
 ## Front-End Specifications
 * Add a new PRIVATE page - /bills.
