@@ -15,7 +15,7 @@ This document exists to formalise our workflow when it comes to developing featu
 ## Starting Work on an Issue
 1. Move the issue to the **In Progress** column.
 2. Create a new appropriately named **feature branch on your own fork**. Branch from **main**.
-3. Create a **Draft **PR. If it is not marked as draft, people may review it prematurely which is frustrating for all involved.
+3. Create a **Draft** PR. If it is not marked as draft, people may review it prematurely which is frustrating for all involved.
 4. Assign yourself to the PR.
 5. Label the PR appropriately.
 
