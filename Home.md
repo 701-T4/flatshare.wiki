@@ -1,4 +1,4 @@
-Welcome to the platform wiki!
+**Welcome to the platform wiki!**
 
 This project is for a SOFTENG 701 project at the University of Auckland. 
 
