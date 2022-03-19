@@ -16,6 +16,6 @@
 | John Jia          | Feature              | Account Management and sharing link code      | 22-03-11 |
 | Maggie Pedersen   | Feature              | Account Management and sharing link code      | 22-03-11 |
 | Kayla Aylward     | Documentation        | Wiki Update/Organisation                      | 22-03-13 |
-| Yujia Wu          | Test                 | Cypress test to frontend                      | 22-03-19 |
 | Kayla Aylward     | Enhancement          | Add users list for house                      | 22-03-18 |
 | John Jia          | Enhancement          | Add users list for house                      | 22-03-18 |
+| Yujia Wu          | Test                 | Cypress test to frontend                      | 22-03-19 |
