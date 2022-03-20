@@ -22,6 +22,8 @@
 | John Jia          | Feature              | Account Management and sharing link code      | 22-03-11 |
 | Maggie Pedersen   | Feature              | Account Management and sharing link code      | 22-03-11 |
 | Kayla Aylward     | Documentation        | Wiki Update/Organisation                      | 22-03-13 |
+| Owen Wang         | Design/Feature       | Sign-in page frontend                         | 22-03-14 |
+| Peter Zhong       | Design/Feature       | Sign-in page frontend                         | 22-03-14 |
 | Simon Cheng       | Enhancement          | Environment Configuration Script              | 22-03-15 |
 | Kelvin Shen       | Documentation        | Attribution files                             | 22-03-15 |
 | Kayla Aylward     | Enhancement          | Add users list for house                      | 22-03-18 |
@@ -34,6 +36,8 @@
 | Luxman Jeyarajah  | Feature              | Task splitting backend                        | 22-03-19 |
 | Maggie Pedersen   | Feature              | Task splitting backend                        | 22-03-19 |
 | Samuel Chen       | Feature              | Bill splitting frontend                       | 22-03-20 |
+| Samuel Chen       | Feature              | Bill splitting frontend                       | 22-03-20 |
+| Peter Zhong       | Feature              | Bill splitting frontend                       | 22-03-20 |
 | Andreas Knapp     | Feature              | Setup nest database and endpoints with User   | 22-03-20 |
 | Andreas Knapp     | Feature              | Setup Notes database and endpoints            | 22-03-20 |
 | Abhijote Rehal    | Feature              | Setup Notes database and endpoints            | 22-03-20 |
