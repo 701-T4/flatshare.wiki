@@ -14,8 +14,11 @@
 | Kelvin Shen       | Feature              | Firebase Authentication Google SignIn         | 22-03-07 |
 | Amy Lyu           | Design/Feature       | Sharing link component                        | 22-03-07 |
 | Akash Ashok       | Design/Feature       | Sharing link component                        | 22-03-07 |
+| Johnny Zheng      | Feature              | Landing page                                  | 22-03-07 |
+| Owen Wang         | Feature              | Landing page                                  | 22-03-07 |
 | Abhijote Rehal    | Feature              | User login guard                              | 22-03-10 |
 | Brooke Knowles    | Feature              | User login guard                              | 22-03-10 |
+| Johnny Zheng      | Feature              | Front end CI/CD and CodeQL                    | 22-03-10 |
 | John Jia          | Feature              | Account Management and sharing link code      | 22-03-11 |
 | Maggie Pedersen   | Feature              | Account Management and sharing link code      | 22-03-11 |
 | Kayla Aylward     | Documentation        | Wiki Update/Organisation                      | 22-03-13 |
