@@ -36,7 +36,7 @@
 | Luxman Jeyarajah  | Feature              | Task splitting backend                        | 22-03-19 |
 | Maggie Pedersen   | Feature              | Task splitting backend                        | 22-03-19 |
 | Samuel Chen       | Feature              | Bill splitting frontend                       | 22-03-20 |
-| Samuel Chen       | Feature              | Bill splitting frontend                       | 22-03-20 |
+| Owen Wang         | Feature              | Bill splitting frontend                       | 22-03-20 |
 | Peter Zhong       | Feature              | Bill splitting frontend                       | 22-03-20 |
 | Andreas Knapp     | Feature              | Setup nest database and endpoints with User   | 22-03-20 |
 | Andreas Knapp     | Feature              | Setup Notes database and endpoints            | 22-03-20 |
