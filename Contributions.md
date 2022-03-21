@@ -31,6 +31,7 @@
 | Yujia Wu          | Test                 | Cypress test to frontend                      | 22-03-19 |
 | Amy Lyu           | Test                 | Cypress test to frontend                      | 22-03-19 |
 | Aryan S Ronee     | Feature              | Notes Page Frontend                           | 22-03-19 |
+| Rahul Ahluwalia   | Design/Feature       | Notes Page Frontend                           | 22-03-19 |
 | Oscar Li          | Feature              | Bill splitting backend                        | 22-03-19 |
 | Simon Cheng       | Feature              | Bill splitting backend                        | 22-03-19 |
 | Brooke Knowles    | Feature              | Task splitting backend                        | 22-03-19 |
