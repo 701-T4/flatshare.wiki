@@ -30,6 +30,7 @@
 | John Jia          | Enhancement          | Add users list for house                      | 22-03-18 |
 | Yujia Wu          | Test                 | Cypress test to frontend                      | 22-03-19 |
 | Amy Lyu           | Test                 | Cypress test to frontend                      | 22-03-19 |
+| Akash Ashok       | Feature              | Notes Page Frontend                           | 22-03-19 |
 | Aryan S Ronee     | Feature              | Notes Page Frontend                           | 22-03-19 |
 | Rahul Ahluwalia   | Design/Feature       | Notes Page Frontend                           | 22-03-19 |
 | Oscar Li          | Feature              | Bill splitting backend                        | 22-03-19 |
