@@ -44,3 +44,5 @@
 | Andreas Knapp     | Feature              | Setup nest database and endpoints with User   | 22-03-20 |
 | Andreas Knapp     | Feature              | Setup Notes database and endpoints            | 22-03-20 |
 | Abhijote Rehal    | Feature              | Setup Notes database and endpoints            | 22-03-20 |
+| Kelvin Shen       | Feature              | Task splitting frontend                       | 22-03-20 |
+| Johnny Zheng      | Feature              | Task splitting frontend                       | 22-03-20 |
