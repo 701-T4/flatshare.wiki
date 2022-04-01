@@ -5,13 +5,15 @@
   * [Project Proposal][projProp]
   * [Contributions][contributions]
   * [Specifications][specifications]
-    * [Development Environment Specification][devEnvSpec]
-    * [Account Management Specification][accSpec]
-    * [Bill Splitting Specification][billSpec]
-    * [Task Splitting Specification][taskSpec]
-    * [Passwords Specification][passSpec]
-    * [Flat Management Specification][manageSpec]
-    * [Announcements Specification][announceSpec]
+    * **Team 3 Feature Specifications for A2**
+      * [Flat Management Specification][manageSpec]
+      * [Announcements Specification][announceSpec]
+    * **Team 4 Feature Specifications for A1**
+      * [Development Environment Specification][devEnvSpec]
+      * [Account Management Specification][accSpec]
+      * [Bill Splitting Specification][billSpec]
+      * [Task Splitting Specification][taskSpec]
+      * [Passwords Specification][passSpec]
 * **Tips and Tricks**
   * [How to 'Issues' (GitHub Checklist)][howToIssues]
   * **React**
