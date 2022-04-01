@@ -4,12 +4,14 @@
   * [Introduction and Tools][introTools]
   * [Project Proposal][projProp]
   * [Contributions][contributions]
-  * [Specifications][specifications]
+  * **Specifications**
     * [Development Environment Specification][devEnvSpec]
     * [Account Management Specification][accSpec]
     * [Bill Splitting Specification][billSpec]
     * [Task Splitting Specification][taskSpec]
     * [Passwords Specification][passSpec]
+    * [Flat Management Specification][manageSpec]
+    * [Announcements Specification][announceSpec]
 * **Tips and Tricks**
   * [How to 'Issues' (GitHub Checklist)][howToIssues]
   * **React**
@@ -44,7 +46,6 @@
 [introTools]: https://github.com/701-T4/platform/wiki/JavaScript-Ecosystem-and-Repository-Tools
 [devEnvSpec]: https://github.com/701-T4/platform/wiki/Development-Environment-Specification
 [contributions]: https://github.com/701-T4/platform/wiki/Contributions
-[specifications]: https://github.com/701-T4/platform/wiki/Specifications
 [projProp]: https://github.com/701-T4/platform/wiki/Project-Proposal
 [reactIntro]: https://github.com/701-T4/platform/wiki/Quick-React---JS-Intro
 [reactConvent]: https://github.com/701-T4/platform/wiki/React-Code-Conventions
@@ -56,5 +57,7 @@
 [billSpec]: https://github.com/701-T4/platform/wiki/Bill-Splitting-Specification
 [taskSpec]: https://github.com/701-T4/platform/wiki/Task-Splitting-Specification
 [passSpec]: https://github.com/701-T4/platform/wiki/Passwords-Specification
+[manageSpec]: https://github.com/701-T4/flatshare/wiki/Manage-Flat-Specification
+[announceSpec]: https://github.com/701-T4/flatshare/wiki/Announcements-Specification
 [setupCD]: https://github.com/701-T4/flatshare/wiki/Deployment-Setup
 [Extract-JWT(JSON-Web-Token)-for-endpoint-debugging]: https://github.com/701-T4/flatshare/wiki/Extract-JWT(JSON-Web-Token)-for-endpoint-debugging
