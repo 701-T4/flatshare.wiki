@@ -18,6 +18,7 @@ This page allows users to log in notes for their other flatmates. There are thre
 
 
 ### Front-End
+* Add notes page to private router
 
 
 ### Images
