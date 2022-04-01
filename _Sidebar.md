@@ -4,7 +4,7 @@
   * [Introduction and Tools][introTools]
   * [Project Proposal][projProp]
   * [Contributions][contributions]
-  * **Specifications**
+  * [Specifications][specifications]
     * [Development Environment Specification][devEnvSpec]
     * [Account Management Specification][accSpec]
     * [Bill Splitting Specification][billSpec]
@@ -44,6 +44,7 @@
 [introTools]: https://github.com/701-T4/platform/wiki/JavaScript-Ecosystem-and-Repository-Tools
 [devEnvSpec]: https://github.com/701-T4/platform/wiki/Development-Environment-Specification
 [contributions]: https://github.com/701-T4/platform/wiki/Contributions
+[specifications]: https://github.com/701-T4/platform/wiki/Specifications
 [projProp]: https://github.com/701-T4/platform/wiki/Project-Proposal
 [reactIntro]: https://github.com/701-T4/platform/wiki/Quick-React---JS-Intro
 [reactConvent]: https://github.com/701-T4/platform/wiki/React-Code-Conventions
