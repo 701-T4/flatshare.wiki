@@ -61,7 +61,7 @@
 [billSpec]: https://github.com/701-T4/platform/wiki/Bill-Splitting-Specification
 [taskSpec]: https://github.com/701-T4/platform/wiki/Task-Splitting-Specification
 [passSpec]: https://github.com/701-T4/platform/wiki/Passwords-Specification
-[manageSpec]: https://github.com/701-T4/flatshare/wiki/Manage-Flat-Specification
+[manageSpec]: https://github.com/701-T4/flatshare/wiki/Flat-Management-Specification
 [announceSpec]: https://github.com/701-T4/flatshare/wiki/Announcements-Specification
 [issuesSpec]: https://github.com/701-T4/flatshare/wiki/Maintenance-Issues-Specification
 [notesSpec]: https://github.com/701-T4/flatshare/wiki/Notes-Page-Specification
