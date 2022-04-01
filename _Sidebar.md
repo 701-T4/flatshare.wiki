@@ -4,7 +4,7 @@
   * [Introduction and Tools][introTools]
   * [Project Proposal][projProp]
   * [Contributions][contributions]
-  * **Specifications**
+  * [Specifications][specifications]
     * [Development Environment Specification][devEnvSpec]
     * [Account Management Specification][accSpec]
     * [Bill Splitting Specification][billSpec]
@@ -59,5 +59,6 @@
 [passSpec]: https://github.com/701-T4/platform/wiki/Passwords-Specification
 [manageSpec]: https://github.com/701-T4/flatshare/wiki/Manage-Flat-Specification
 [announceSpec]: https://github.com/701-T4/flatshare/wiki/Announcements-Specification
+[specifications]: https://github.com/701-T4/flatshare/wiki/Specifications
 [setupCD]: https://github.com/701-T4/flatshare/wiki/Deployment-Setup
 [Extract-JWT(JSON-Web-Token)-for-endpoint-debugging]: https://github.com/701-T4/flatshare/wiki/Extract-JWT(JSON-Web-Token)-for-endpoint-debugging
