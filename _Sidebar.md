@@ -8,6 +8,7 @@
     * **Team 3 Feature Specifications for A2**
       * [Flat Management Specification][manageSpec]
       * [Announcements Specification][announceSpec]
+      * [Maintenance Issues Specification][issuesSpec]
       * [Notes Page Specification][notesSpec]
     * **Team 4 Feature Specifications for A1**
       * [Development Environment Specification][devEnvSpec]
@@ -62,6 +63,7 @@
 [passSpec]: https://github.com/701-T4/platform/wiki/Passwords-Specification
 [manageSpec]: https://github.com/701-T4/flatshare/wiki/Manage-Flat-Specification
 [announceSpec]: https://github.com/701-T4/flatshare/wiki/Announcements-Specification
+[issuesSpec]: https://github.com/701-T4/flatshare/wiki/Maintenance-Issues-Specification
 [notesSpec]: https://github.com/701-T4/flatshare/wiki/Notes-Page-Specification
 [specifications]: https://github.com/701-T4/flatshare/wiki/Specifications
 [setupCD]: https://github.com/701-T4/flatshare/wiki/Deployment-Setup
