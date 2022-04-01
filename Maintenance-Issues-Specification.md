@@ -2,6 +2,7 @@
 Samuel Liu <br/>
 Samantha Jermyn <br/>
 Hazel Williams <br/>
+Sherman Chin <br/>
 
 ### Description:
 
@@ -54,7 +55,7 @@ This page allows users to log maintenance issues. Note that it does Not send the
 * People can click an issue to open a details page.
     * This page should be on /issues/{id} - to implement this and for getting path params, look at the react router.
     * There the user can upload proof (pdf or image).
-    * Generate a uuidv4 string (npm uuid), name the file that, send the generated link to the backend.
+    * Generate a uuidv4 string (npm uuid), name the file that, send the generated link to the backend, and display a link to the image.
     * The details page should also name the issue, show description, logged date and user that created it
     * The OWNER of the task should be able to edit parameters, such as the description, name.
 * Go back to the dashboard button.
@@ -70,8 +71,8 @@ This page allows users to log maintenance issues. Note that it does Not send the
 ![image](https://user-images.githubusercontent.com/28725774/160963523-92726c29-3dc6-461d-9195-fc86a651b086.png)
 
 #### Issues Page:
-![image](https://user-images.githubusercontent.com/28725774/160957654-a2a98031-e7e2-422d-b1e6-a4fb95662b99.png)
+![image](https://user-images.githubusercontent.com/90881342/161351579-092ff1c0-6c67-4816-9d32-7598f8d5d500.png)
 
 #### Issue Detail Page:
-![image](https://user-images.githubusercontent.com/28725774/160957737-3964c844-dde5-483b-a9f1-3c8db5d53e1f.png)
+![image](https://user-images.githubusercontent.com/90881342/161351684-c4e4957e-f350-496a-997d-ef53aad77dc9.png)
 
