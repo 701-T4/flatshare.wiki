@@ -2,6 +2,7 @@
 - [Flat Management Specification][manageSpec]
 - [Announcements Specification][announceSpec]
 - [Maintenance Issues Specification][issuesSpec]
+- [Notes Page Specification][notesSpec]
 
 ## Team 4 Feature Specifications for A1
 - [Development Environment Specification][devEnvSpec]
@@ -18,4 +19,5 @@
 [billSpec]: https://github.com/701-T4/platform/wiki/Bill-Splitting-Specification
 [taskSpec]: https://github.com/701-T4/platform/wiki/Task-Splitting-Specification
 [passSpec]: https://github.com/701-T4/platform/wiki/Passwords-Specification
+[notesSpec]: https://github.com/701-T4/flatshare/wiki/Notes-Page-Specification
 
