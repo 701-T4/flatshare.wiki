@@ -1,6 +1,7 @@
 ## Team 3 Feature Specifications for A2
 - [Flat Management Specification][manageSpec]
 - [Announcements Specification][announceSpec]
+- [Maintenance Issues Specification][issuesSpec]
 
 ## Team 4 Feature Specifications for A1
 - [Development Environment Specification][devEnvSpec]
@@ -11,6 +12,7 @@
 
 [manageSpec]: https://github.com/701-T4/flatshare/wiki/Manage-Flat-Specification
 [announceSpec]: https://github.com/701-T4/flatshare/wiki/Announcements-Specification
+[issuesSpec]: https://github.com/701-T4/flatshare/wiki/Maintenance-Issues-Specification
 [devEnvSpec]: https://github.com/701-T4/platform/wiki/Development-Environment-Specification
 [accSpec]: https://github.com/701-T4/platform/wiki/Account-Management-Specification
 [billSpec]: https://github.com/701-T4/platform/wiki/Bill-Splitting-Specification
