@@ -11,7 +11,7 @@
 - [Task Splitting Specification][taskSpec]
 - [Passwords Specification][passSpec]
 
-[manageSpec]: https://github.com/701-T4/flatshare/wiki/Manage-Flat-Specification
+[manageSpec]: https://github.com/701-T4/flatshare/wiki/Flat-Management-Specification
 [announceSpec]: https://github.com/701-T4/flatshare/wiki/Announcements-Specification
 [issuesSpec]: https://github.com/701-T4/flatshare/wiki/Maintenance-Issues-Specification
 [devEnvSpec]: https://github.com/701-T4/platform/wiki/Development-Environment-Specification
