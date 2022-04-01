@@ -8,6 +8,7 @@
     * **Team 3 Feature Specifications for A2**
       * [Flat Management Specification][manageSpec]
       * [Announcements Specification][announceSpec]
+      * [Notes Page Specification][notesSpec]
     * **Team 4 Feature Specifications for A1**
       * [Development Environment Specification][devEnvSpec]
       * [Account Management Specification][accSpec]
@@ -61,6 +62,7 @@
 [passSpec]: https://github.com/701-T4/platform/wiki/Passwords-Specification
 [manageSpec]: https://github.com/701-T4/flatshare/wiki/Manage-Flat-Specification
 [announceSpec]: https://github.com/701-T4/flatshare/wiki/Announcements-Specification
+[notesSpec]: https://github.com/701-T4/flatshare/wiki/Notes-Page-Specification
 [specifications]: https://github.com/701-T4/flatshare/wiki/Specifications
 [setupCD]: https://github.com/701-T4/flatshare/wiki/Deployment-Setup
 [Extract-JWT(JSON-Web-Token)-for-endpoint-debugging]: https://github.com/701-T4/flatshare/wiki/Extract-JWT(JSON-Web-Token)-for-endpoint-debugging
