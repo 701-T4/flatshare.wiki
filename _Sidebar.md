@@ -29,6 +29,7 @@
   * **Team 3 Documentation for A2**
     * **Subteam 1**
     * **Subteam 2**
+      * [Subteam-2 26-03-2022][st2m1]
     * **Subteam 3**
     * **Whole Team**
   * **Team 4 Documentation for A1**
@@ -75,3 +76,4 @@
 [setupCD]: https://github.com/701-T4/flatshare/wiki/Deployment-Setup
 [internalDoc]: https://github.com/701-T4/flatshare/wiki/Internal-Documentations
 [Extract-JWT(JSON-Web-Token)-for-endpoint-debugging]: https://github.com/701-T4/flatshare/wiki/Extract-JWT(JSON-Web-Token)-for-endpoint-debugging
+[st2m1]: https://github.com/701-T4/flatshare/wiki/Subteam-2-26-03-2022
