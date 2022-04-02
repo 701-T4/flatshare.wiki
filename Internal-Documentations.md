@@ -1,0 +1,32 @@
+## Team 3 Documentation for A2
+### Subteam 1
+
+### Subteam 2
+
+### Subteam 3
+
+
+## Team 4 Documentation for A2
+[Team Agreement][teamAgreement]
+
+Meeting Minutes - Front End
+- [Front-End 06-03-22][FE060322]
+
+Meeting Minutes - Back End
+
+Meeting Minutes - Whole Team
+- [Whole-Team 01-03-22][WT010322]
+- [Whole-Team 02-03-22][WT020322]
+- [Whole-Team 14-03-22][WT140322]
+
+Recordings
+- [Whole-Team 01-03-22][rec010322]
+- [Whole-Team 02-03-22][rec020322]
+
+[teamAgreement]: https://github.com/701-T4/platform/wiki/Team-Agreement
+[WT010322]: https://github.com/701-T4/platform/wiki/Meeting---Whole-Team-01-03-22
+[WT020322]: https://github.com/701-T4/platform/wiki/Meeting---Whole-Team-02-03-22
+[WT140322]: https://github.com/701-T4/flatshare/wiki/Whole-Team-14-03-22
+[FE060322]: https://github.com/701-T4/platform/wiki/meeting-06-03
+[rec010322]: https://drive.google.com/file/d/1-bqXYF7sxu5Et0tMU7sZvneoP0pwiXgB/view?usp=sharing
+[rec020322]: https://drive.google.com/file/d/1XuzQgwjx54e-arCweKFts8FuduS6qqgj/view?usp=sharing
