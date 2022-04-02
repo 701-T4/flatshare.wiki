@@ -28,3 +28,20 @@ This page allows users to log in notes for their other flatmates. There are thre
 
 
 ### Images
+#### Notes Page:
+![Notes_page](https://user-images.githubusercontent.com/68876594/161355658-822a0945-2ebd-4b8d-9560-c68db097ad60.PNG)
+
+#### Create Notes Page:
+![create_note](https://user-images.githubusercontent.com/68876594/161355693-571655ad-eb7b-46d4-a704-d5c699422678.PNG)
+
+#### Plain Note:  
+![plain_note](https://user-images.githubusercontent.com/68876594/161355716-85d20cef-b3c3-49c3-9db8-099d39e910cc.png)
+
+#### Secret Note:
+![secret_hide](https://user-images.githubusercontent.com/68876594/161355733-8b5d0dc3-eebc-4f80-b401-1ab7ec9a3731.png)
+![secret](https://user-images.githubusercontent.com/68876594/161355738-e6db0d45-8b20-42e9-bb31-69714d94c96a.png)
+
+#### Wifi Note:
+![wifi](https://user-images.githubusercontent.com/68876594/161355751-cadc6502-cc10-44c9-8858-cdacbb08ec35.png)
+![qr_wifi](https://user-images.githubusercontent.com/68876594/161355754-f0c76418-15af-49d7-8577-9953f9b0bd07.png)
+
