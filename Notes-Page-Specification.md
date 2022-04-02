@@ -1,7 +1,7 @@
 ### Authors
-Louis Chuo
-
-Darpan Kapadia
+Louis Chuo<br>
+Darpan Kapadia<br>
+Corban Draper<br>
 
 ### Description
 This page allows users to log in notes for their other flatmates. There are three versions of notes that the user can make: plain, secret and wifi. Plain is a normal text note, secret is a password style text that can be revealed with a press of a button, and wifi is the same as secret but with the added QR code of the password. Note that secret is not password protected, only hidden until the press of a button reveals it, as such, other flatmates have access to it. A use example would be for Flatmate A discovering that someone left their keys on the ground. They then make a plain note to inform the other flatmates of this, and states where he placed it. When flatmate B then checks out the notes page and finds and retrieves their keys. 
@@ -17,7 +17,23 @@ This page allows users to log in notes for their other flatmates. There are thre
 
 
 ### Back-End
-
+* Introduce a new 'notes' table with following columns:
+  * id
+  * name
+  * value
+  * type (enum with values 'PLAIN', 'SECRET', 'WIFI')
+  * house
+* Add endpoints:
+  * GET /house/note
+    * Retrieve all notes in the house
+  * POST /house/note
+    * Create a new note
+  * PUT /house/note/{id}
+    * Edit an existing note
+    * Anyone in the house can edit any value
+  * DELETE /house/notes/{id}
+    * Delete a note
+    * Anyone in the house can delete a note
 
 ### Front-End
 * Add notes page to private router
