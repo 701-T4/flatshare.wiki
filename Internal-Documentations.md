@@ -2,6 +2,7 @@
 ### Subteam 1
 
 ### Subteam 2
+- [Subteam-2 26-03-2022][st2m1]
 
 ### Subteam 3
 
@@ -31,3 +32,4 @@ Recordings
 [FE060322]: https://github.com/701-T4/platform/wiki/meeting-06-03
 [rec010322]: https://drive.google.com/file/d/1-bqXYF7sxu5Et0tMU7sZvneoP0pwiXgB/view?usp=sharing
 [rec020322]: https://drive.google.com/file/d/1XuzQgwjx54e-arCweKFts8FuduS6qqgj/view?usp=sharing
+[st2m1]: https://github.com/701-T4/flatshare/wiki/Subteam-2-26-03-2022
