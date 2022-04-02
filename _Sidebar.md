@@ -32,6 +32,9 @@
       * [Subteam-2 26-03-2022][st2m1]
       * [Subteam-2 28-03-2022][st2m2]
     * **Subteam 3**
+      * [Subteam-3 25-03-2022][st3m1]
+      * [Subteam-3 29-03-2022][st3m2]
+      * [Subteam-3 31-03-2022][st3m3]
     * **Whole Team**
   * **Team 4 Documentation for A1**
     * [Team Agreement][teamAgreement]
@@ -79,3 +82,6 @@
 [Extract-JWT(JSON-Web-Token)-for-endpoint-debugging]: https://github.com/701-T4/flatshare/wiki/Extract-JWT(JSON-Web-Token)-for-endpoint-debugging
 [st2m1]: https://github.com/701-T4/flatshare/wiki/Subteam-2-26-03-2022
 [st2m2]: https://github.com/701-T4/flatshare/wiki/Subteam-2-28-03-2022
+[st3m1]: https://github.com/701-T4/flatshare/wiki/Sub-Team-3-25-03-2022
+[st3m2]: https://github.com/701-T4/flatshare/wiki/Sub-Team-3-29-03-2022
+[st3m3]: https://github.com/701-T4/flatshare/wiki/Sub-Team-3-31-03-2022
