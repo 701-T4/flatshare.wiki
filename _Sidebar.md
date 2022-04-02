@@ -25,18 +25,23 @@
   * **Backend**
     * [Extract JWT(JSON Web Token) for endpoint debugging][Extract-JWT(JSON-Web-Token)-for-endpoint-debugging]
   * [Troubleshooting][troubleshotting]
-* **Internal Documentation**
-  * [Team Agreement][teamAgreement]
-  * **Meeting Minutes - Front End**
-    * [Front-End 06-03-22][FE060322]
-  * **Meeting Minutes - Back End**
-  * **Meeting Minutes - Whole Team**
-    * [Whole-Team 01-03-22][WT010322]
-    * [Whole-Team 02-03-22][WT020322]
-    * [Whole-Team 14-03-22][WT140322]
-  * **Recordings**
-    * [Whole-Team 01-03-22][rec010322]
-    * [Whole-Team 02-03-22][rec020322]
+* [Internal Documentations][internalDoc]
+  * **Team 3 Documentation for A2**
+    * **Subteam 1**
+    * **Subteam 2**
+    * **Subteam 3**
+  * **Team 4 Documentation for A1**
+    * [Team Agreement][teamAgreement]
+    * **Meeting Minutes - Front End**
+      * [Front-End 06-03-22][FE060322]
+    * **Meeting Minutes - Back End**
+    * **Meeting Minutes - Whole Team**
+      * [Whole-Team 01-03-22][WT010322]
+      * [Whole-Team 02-03-22][WT020322]
+      * [Whole-Team 14-03-22][WT140322]
+    * **Recordings**
+      * [Whole-Team 01-03-22][rec010322]
+      * [Whole-Team 02-03-22][rec020322]
 * **Repository Setup**
   * [Setting up Continuous Deployment][setupCD]
 
@@ -67,4 +72,5 @@
 [notesSpec]: https://github.com/701-T4/flatshare/wiki/Notes-Page-Specification
 [specifications]: https://github.com/701-T4/flatshare/wiki/Specifications
 [setupCD]: https://github.com/701-T4/flatshare/wiki/Deployment-Setup
+[internalDoc]: https://github.com/701-T4/flatshare/wiki/Internal-Documentations
 [Extract-JWT(JSON-Web-Token)-for-endpoint-debugging]: https://github.com/701-T4/flatshare/wiki/Extract-JWT(JSON-Web-Token)-for-endpoint-debugging
