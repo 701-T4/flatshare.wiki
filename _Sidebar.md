@@ -30,6 +30,7 @@
     * **Subteam 1**
     * **Subteam 2**
     * **Subteam 3**
+    * **Whole Team**
   * **Team 4 Documentation for A1**
     * [Team Agreement][teamAgreement]
     * **Meeting Minutes - Front End**
