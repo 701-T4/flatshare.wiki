@@ -51,3 +51,26 @@
 | Abhijote Rehal    | Feature              | Setup Notes database and endpoints            | 22-03-20 |
 | Kelvin Shen       | Feature              | Task splitting frontend                       | 22-03-20 |
 | Johnny Zheng      | Feature              | Task splitting frontend                       | 22-03-20 |
+
+### Team Name and Username
+| Abhi Rehal | AbhiRehal |
+| Akash Ashok | akash744 |
+| Amy Lyyu | alyu201 |
+| Andreas Knapp | wqsz7xn |
+| Aryan Ronee | uoa-aron577 |
+| Brooke Knowles | brookeknowles |
+| Fraser McCallum | frasermmc9 |
+| Jackson Chadfield | j-chad |
+| John Jia | justcrossheaven |
+| Johnny Zheng | yzhe819 |
+| Kayla Aylward | ShenaeA |
+| Kelvin Shen | wshe874 |
+| Luxman Jeyarajah | ljey973 |
+| Maggie Pederson | mped822 |
+| Oscar Li | oscarli00 |
+| Owen Wang | FriedhelmWS |
+| Peter Zhong | GlockTian |
+| Rahul Ahluwalia | RahulA2000 |
+| Samuel Chen | Sparye |
+| Simon Cheng | simoncheng987 |
+| Yujia Wu | ywu666 |
