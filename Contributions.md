@@ -53,6 +53,8 @@
 | Johnny Zheng      | Feature              | Task splitting frontend                       | 22-03-20 |
 
 ### Team Name and Username
+| Full Name | GitHub Username|
+|-------------------|----------------------|
 | Abhi Rehal | AbhiRehal |
 | Akash Ashok | akash744 |
 | Amy Lyyu | alyu201 |
