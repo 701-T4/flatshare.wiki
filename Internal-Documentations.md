@@ -5,6 +5,7 @@
 
 ### Subteam 3
 
+### Whole Team
 
 ## Team 4 Documentation for A2
 [Team Agreement][teamAgreement]
