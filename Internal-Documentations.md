@@ -11,7 +11,6 @@
 - [Subteam-3 29-03-2022][st3m2]
 - [Subteam-3 31-03-2022][st3m3]
 
-### Whole Team
 ## Team 3 Whole Team Meeting Minutes for A2
 - [Whole Team 22 Mar][WT-A2-1]
 - [Whole Team 29 Mar][WT-A2-2]
