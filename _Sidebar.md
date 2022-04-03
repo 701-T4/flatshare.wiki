@@ -57,6 +57,10 @@
 * **Repository Setup**
   * [Setting up Continuous Deployment][setupCD]
 
+
+[WT-A2-1]: https://github.com/701-T4/flatshare/wiki/team3-mar-22
+[WT-A2-2]: https://github.com/701-T4/flatshare/wiki/team3-mar-29
+[WT-A2-3]: https://github.com/701-T4/flatshare/wiki/team3-apr-2
 [home]: https://github.com/701-T4/platform/wiki
 [WT010322]: https://github.com/701-T4/platform/wiki/Meeting---Whole-Team-01-03-22
 [WT020322]: https://github.com/701-T4/platform/wiki/Meeting---Whole-Team-02-03-22
