@@ -1,5 +1,27 @@
 ## Team 3 Contribution for A2
 
+| Name | UPI | Contributions |
+|------|-----|---------------|
+|Jiaru (Mercury)|jlin296|Manage Flat Page, Fix project Git history, Dashboard Announcement component
+|Calvin | ckar364 | Modifications to Notes dashboard, documentation, presentation |
+|Cameron | chol840 | Implemented notes page grid functionality & note edit functionality, misc QoL changes, styling changes, bug fixes & PR reviews. |
+|Corban | cdra334 | Link Notes page to backend, set up note page routing, various additions and tweaks to create and edit note modals, wiki |
+|Darpan | dkap937 | Added default profile picture if user has signed in with email, wiki |
+|Hazel | hwil965 | Issues page + related components, Helped with issues detail page, Documentation |
+|Jiayou | jyao244 | Create button, notes grid, wifi note bug, PR reviews |
+|Louis | lchu090 | Notes Page formatting, fixing landing page scaling bug, wiki contributions |
+|Raina | yson590 | PUT /user endpoint implementation,Announcement Page, UI/UX design,Global issues/bugs and styling fixing, Mobile responsive design implementation,  Documentation, Team management/administration |
+|Rushaan | rdum464 | Bug fixing on notes page, PR reviews |
+|Adam | awie660 | House settings component, GET /house/announcements endpoint, announcement model |
+|Hajin | hkim532 | Created Occupants Panel and Announcements Modal Form component. Fixed main branch history. Documentation. Organised team meetings. |
+|Jimmy | swan825 | Announcement Card and Panel components, PUT /house/update endpoint, various bug fixes |
+|Samantha | sjer215 | Issues wiki page, Pull request review |
+|Samuel | sliu929 | Past Issues component, Issues wiki page, Pull request review |
+|Seong | sher812 | PUT /house/issue/{id}/resolve, Issue Details Page, Edit Issues Page |
+|Syon | sdiv877 | PUT /house/announcements, Updated GET house/ to contain latestAnnouncement, Added a BackButton component to relevant pages,Presentation |
+|Joel | jhut693 | GET /house/issue, GET /house/issue/{id}, POST /house/issue, PUT /house/issue/{id}, DELETE /house/issue{id}, issue model/schema, issue services tests, called backend API from NewIssueCard.tsx, added email sending service from issues page, documentation, presentation |
+|Sherman | schi314 | Fix upload image bug in edit bills card, Update edit issue card to upload images, Add image uploads to create issue card |
+|Lance | ldel510 | DTOs for issue-related endpoints, Updated issue db and controllers to support persistence of image data for issues |
 
 
 ## Team 4 Contribution for A1
