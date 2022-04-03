@@ -18,7 +18,7 @@
 |Samantha | sjer215 | Issues wiki page, Pull request review |
 |Samuel | sliu929 | Past Issues component, Issues wiki page, Pull request review |
 |Seong | sher812 | PUT /house/issue/{id}/resolve, Issue Details Page, Edit Issues Page |
-|Syon | sdiv877 | PUT /house/announcements, Updated GET house/ to contain latestAnnouncement, Added a BackButton component to relevant pages,Presentation |
+|Syon | sdiv877 | PUT /house/announcements, Updated GET house/ for latestAnnouncement, BackButton component, Presentation |
 |Joel | jhut693 | GET /house/issue, GET /house/issue/{id}, POST /house/issue, PUT /house/issue/{id}, DELETE /house/issue{id}, issue model/schema, issue services tests, called backend API from NewIssueCard.tsx, added email sending service from issues page, documentation, presentation |
 |Sherman | schi314 | Fix upload image bug in edit bills card, Update edit issue card to upload images, Add image uploads to create issue card |
 |Lance | ldel510 | DTOs for issue-related endpoints, Updated issue db and controllers to support persistence of image data for issues |
