@@ -12,6 +12,10 @@
 - [Subteam-3 31-03-2022][st3m3]
 
 ### Whole Team
+## Team 3 Whole Team Meeting Minutes for A2
+- [Whole Team 22 Mar][WT-A2-1]
+- [Whole Team 29 Mar][WT-A2-2]
+- [Whole Team 2 Apr][WT-A2-3]
 
 ## Team 4 Documentation for A2
 [Team Agreement][teamAgreement]
@@ -37,6 +41,11 @@ Recordings
 [FE060322]: https://github.com/701-T4/platform/wiki/meeting-06-03
 [rec010322]: https://drive.google.com/file/d/1-bqXYF7sxu5Et0tMU7sZvneoP0pwiXgB/view?usp=sharing
 [rec020322]: https://drive.google.com/file/d/1XuzQgwjx54e-arCweKFts8FuduS6qqgj/view?usp=sharing
+
+[WT-A2-1]: https://github.com/701-T4/flatshare/wiki/team3-mar-22
+[WT-A2-2]: https://github.com/701-T4/flatshare/wiki/team3-mar-29
+[WT-A2-3]: https://github.com/701-T4/flatshare/wiki/team3-apr-2
+
 [st1m1]: https://github.com/701-T4/flatshare/wiki/subteam1-28-mar
 [st1m2]: https://github.com/701-T4/flatshare/wiki/subteam1-30-Mar
 [st2m1]: https://github.com/701-T4/flatshare/wiki/Subteam-2-26-03-2022
