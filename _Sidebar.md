@@ -90,6 +90,8 @@
 [setupCD]: https://github.com/701-T4/flatshare/wiki/Deployment-Setup
 [internalDoc]: https://github.com/701-T4/flatshare/wiki/Internal-Documentations
 [Extract-JWT(JSON-Web-Token)-for-endpoint-debugging]: https://github.com/701-T4/flatshare/wiki/Extract-JWT(JSON-Web-Token)-for-endpoint-debugging
+[st1m1]: https://github.com/701-T4/flatshare/wiki/subteam1-28-mar
+[st1m2]: https://github.com/701-T4/flatshare/wiki/subteam1-30-Mar
 [st2m1]: https://github.com/701-T4/flatshare/wiki/Subteam-2-26-03-2022
 [st2m2]: https://github.com/701-T4/flatshare/wiki/Subteam-2-28-03-2022
 [st3m1]: https://github.com/701-T4/flatshare/wiki/Sub-Team-3-25-03-2022
