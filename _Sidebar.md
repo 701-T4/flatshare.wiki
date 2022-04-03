@@ -3,7 +3,7 @@
 * **Repo Documents**
   * [Introduction and Tools][introTools]
   * [Project Proposal][projProp]
-  * [Contributions][contributions]
+  * [Contributions (Team 3, Team 4)][contributions]
   * [Specifications][specifications]
     * **Team 3 Feature Specifications for A2**
       * [Flat Management Specification][manageSpec]
