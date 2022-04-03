@@ -1,6 +1,7 @@
 ## Team 3 Documentation for A2
 ### Subteam 1
-
+- [Subteam-1 28-03-2022][st1m1]
+- [Subteam-1 30-03-2022][st1m2]
 ### Subteam 2
 - [Subteam-2 26-03-2022][st2m1]
 - [Subteam-2 28-03-2022][st2m2]
@@ -36,6 +37,8 @@ Recordings
 [FE060322]: https://github.com/701-T4/platform/wiki/meeting-06-03
 [rec010322]: https://drive.google.com/file/d/1-bqXYF7sxu5Et0tMU7sZvneoP0pwiXgB/view?usp=sharing
 [rec020322]: https://drive.google.com/file/d/1XuzQgwjx54e-arCweKFts8FuduS6qqgj/view?usp=sharing
+[st1m1]: https://github.com/701-T4/flatshare/wiki/subteam1-28-mar
+[st1m2]: https://github.com/701-T4/flatshare/wiki/subteam1-30-Mar
 [st2m1]: https://github.com/701-T4/flatshare/wiki/Subteam-2-26-03-2022
 [st2m2]: https://github.com/701-T4/flatshare/wiki/Subteam-2-28-03-2022
 [st3m1]: https://github.com/701-T4/flatshare/wiki/Sub-Team-3-25-03-2022
