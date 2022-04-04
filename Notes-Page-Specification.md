@@ -45,19 +45,24 @@ This page allows users to log in notes for their other flatmates. There are thre
 
 ### Images
 #### Notes Page:
-![Notes_page](https://user-images.githubusercontent.com/68876594/161355658-822a0945-2ebd-4b8d-9560-c68db097ad60.PNG)
+![Notes_Page](https://user-images.githubusercontent.com/68996358/161479510-84d1ee64-bf50-4404-bb2f-193a09247167.png)
+
 
 #### Create Notes Page:
-![create_note](https://user-images.githubusercontent.com/68876594/161355693-571655ad-eb7b-46d4-a704-d5c699422678.PNG)
+![Create_Note](https://user-images.githubusercontent.com/68996358/161479699-7d49e631-bcd4-4e9d-87e9-190659ab82b8.png)
+
 
 #### Plain Note:  
-![plain_note](https://user-images.githubusercontent.com/68876594/161355716-85d20cef-b3c3-49c3-9db8-099d39e910cc.png)
+![Plain_Note](https://user-images.githubusercontent.com/68996358/161480085-5c661f67-197a-443a-b9e2-04efc4806559.png)
+
 
 #### Secret Note:
-![secret_hide](https://user-images.githubusercontent.com/68876594/161355733-8b5d0dc3-eebc-4f80-b401-1ab7ec9a3731.png)
-![secret](https://user-images.githubusercontent.com/68876594/161355738-e6db0d45-8b20-42e9-bb31-69714d94c96a.png)
+![Secret_Hide](https://user-images.githubusercontent.com/68996358/161480224-75072e5e-26cd-4c5a-8064-15097b79233b.png)
+![Secret_Reveal](https://user-images.githubusercontent.com/68996358/161480251-f6735469-a091-42e2-ae0d-31ef41cffa55.png)
+
 
 #### Wifi Note:
-![wifi](https://user-images.githubusercontent.com/68876594/161355751-cadc6502-cc10-44c9-8858-cdacbb08ec35.png)
-![qr_wifi](https://user-images.githubusercontent.com/68876594/161355754-f0c76418-15af-49d7-8577-9953f9b0bd07.png)
+![WiFi](https://user-images.githubusercontent.com/68996358/161480408-91167ceb-3b97-47eb-bc73-2b7797532e55.png)
+![QR_WiFi](https://user-images.githubusercontent.com/68996358/161480469-f7d26044-53f3-4c4a-9031-3a52119cfe0b.png)
+
 
