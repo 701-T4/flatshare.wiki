@@ -37,3 +37,7 @@ Implementation due 2 April 2022
       * Description
       * Date Created
       * Author Name
+
+![screencapture-localhost-3001-announcement-2022-04-05-11_05_29](https://user-images.githubusercontent.com/37087904/161646625-3bc7e919-1249-44c2-92df-9faeef1434dc.png)
+![screencapture-localhost-3001-dashboard-2022-04-05-11_05_51](https://user-images.githubusercontent.com/37087904/161646680-8ee54d7a-e0fa-4167-bc39-f81e46f45256.png)
+
