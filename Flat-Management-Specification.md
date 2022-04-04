@@ -59,4 +59,7 @@ Implementation due 2 April 2022
         * Date joined
         * Contract ending date
       * The card should have 'Save' button for changes to be published.
-      
+
+![screencapture-localhost-3001-manage-flat-2022-04-05-11_02_30](https://user-images.githubusercontent.com/37087904/161646365-cc8247cb-cfc0-451a-880e-dcdd4c6340fd.png)
+
+ 
